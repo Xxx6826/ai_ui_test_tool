@@ -14,7 +14,6 @@ actions = get_ai_actions(PAGE_DESCRIPTION)
 if not actions:
     pytest.skip("AI未能生成操作步骤，跳过测试", allow_module_level=True)
 
-
 print("\n📋 AI 生成的操作步骤：")
 for i, action in enumerate(actions, 1):
     print(f"  步骤{i}: {action}")
